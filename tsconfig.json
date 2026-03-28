@@ -22,7 +22,6 @@
       "@modules/*": ["src/modules/*"],
       "@shared/*":  ["src/shared/*"],
       "@config/*":  ["src/config/*"],
-      "@domain/*":  ["src/modules/*/domain/*"]
     }
   }
 }
